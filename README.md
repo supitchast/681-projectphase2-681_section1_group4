@@ -1,4 +1,4 @@
-# MuKhaiMeaow
+# KhaiMeaow
 This is our Web Technology Project, the cat shop "KhaiMeaow"🐈╰(*°▽°*)╯
 
 เว็บไซต์นี้เป็นแพลตฟอร์มสําหรับธุรกิจขายแมว สร้างขึ้นโดยใช้ Node.js เป็น backend และใช้ระบบฐานข้อมูล SQL เพื่อจัดเก็บและเรียกข้อมูลเกี่ยวกับแมวและบริการจำหน่ายแมว<br><br>
