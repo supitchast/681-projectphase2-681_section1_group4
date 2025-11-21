@@ -3,11 +3,13 @@ This is our Web Technology Project, the cat shop "KhaiMeaow"🐈╰(*°▽°*)�
 
 เว็บไซต์นี้เป็นแพลตฟอร์มสําหรับธุรกิจขายแมว สร้างขึ้นโดยใช้ Node.js เป็น backend และใช้ระบบฐานข้อมูล SQL เพื่อจัดเก็บและเรียกข้อมูลเกี่ยวกับแมวและบริการจำหน่ายแมว<br><br>
 
-ในการเรียกใช้บริการ ผู้ใช้ต้องติดตั้ง module ทั้งหมดใน package.json โดยเปิด 2 terminal พร้อมกันได้แก่<br>
+ในการเรียกใช้บริการ ผู้ใช้ต้องติดตั้ง module ทั้งหมดใน package.json nodemon express cors) โดยเปิด 2 terminal พร้อมกันได้แก่<br>
 1. client terminal ใช้คำสั่ง 
 ```bash
 cd sec1_gr4_fe_src/client
-npm install nodemon express cors
+```
+```bash
+npm install 
 ```
 และในไฟล์ package.json ควรมี dependencies เพิ่มเองโดยอัตโนมัติ ดังนี้
 
@@ -35,6 +37,8 @@ npm install nodemon express cors
 
 ```bash
 cd sec1_gr4_ws_src/server
+```
+```bash
 npm install nodemon express dotenv mysql2 cors multer cookie-parser jsonwebtoken
 ```
 และในไฟล์ package.json ควรมี dependencies เพิ่มเองโดยอัตโนมัติ ดังนี้
