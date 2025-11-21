@@ -63,11 +63,11 @@ npm install nodemon express dotenv mysql2 cors multer cookie-parser jsonwebtoken
 }
 ```
 <br>
-หลังจากติดตั้ง module ที่จําเป็นทั้งหมดแล้ว ผู้ใช้จะต้องสร้างฐานข้อมูล SQL ใหม่ โดยเปิดโปรแกรม MySQL Workbench<br>
-และนําเข้าไฟล์ SQL ชื่อ “sec1_gr4_database.sql” เมื่อนำเข้าไฟล์เสร็จสิ้นแล้วให้ทำการ Run และตรวจสอบว่าไม่เกิด error<br>
-หลังจากนั้นคลิกที่แถบ server > users and privileges > Add Account และทำการตั้งชื่อและรหัสผ่านตามต้องการ<br>
-ที่แถบ Schema Privileges ให้ทำการ Add Entry โดยกดปุ่ม Add Entry > Selected Schema: khaimeaow_db > คลิก OK<br>
-ที่แถบ Object Right ให้ทำการเพิ่มสิทธิ์ได้แก่ SELECT,INSERT,UPDATE,DELETE แล้วกด Apply เป็นอันเสร็จสิ้น การตั้งค่าใน SQL<br><br>
+หลังจากติดตั้ง module ที่จําเป็นทั้งหมดแล้ว ผู้ใช้จะต้องสร้างฐานข้อมูล SQL ใหม่ โดยเปิดโปรแกรม MySQL Workbench และทำตามขั้นตอน ดังนี้<br>
+1. นําเข้าไฟล์ SQL ชื่อ “sec1_gr4_database.sql” เมื่อนำเข้าไฟล์เสร็จสิ้นแล้วให้ทำการ Run และตรวจสอบว่าไม่เกิด error<br>
+2. คลิกที่แถบ server > users and privileges > Add Account ทำการตั้งชื่อและรหัสผ่านตามต้องการ<br>
+3. ที่แถบ Schema Privileges กดปุ่ม Add Entry > Selected Schema: khaimeaow_db > คลิก OK<br>
+4. ที่แถบ Object Right ทำการเพิ่มสิทธิ์ได้แก่ SELECT,INSERT,UPDATE,DELETE แล้วกด Apply เป็นอันเสร็จสิ้นการตั้งค่าใน SQL<br><br>
 
 
 ที่ไฟล์ .env กำหนดให้ผู้ใช้ตั้ง DB_USER และ DB_PASSWD เหมือนที่ตั้งใน SQL WorkBench ไว้
