@@ -6,6 +6,7 @@ This is our Web Technology Project, the cat shop "KhaiMeaow"🐈╰(*°▽°*)�
 ในการเรียกใช้บริการ ผู้ใช้ต้องติดตั้ง module ทั้งหมดใน package.json โดยเปิด 2 terminal พร้อมกันได้แก่<br>
 1. client terminal ใช้คำสั่ง 
 ```bash
+cd sec1_gr4_fe_src/client
 npm install nodemon express cors
 ```
 และในไฟล์ package.json ควรมี dependencies เพิ่มเองโดยอัตโนมัติ ดังนี้
@@ -33,6 +34,7 @@ npm install nodemon express cors
   2. server terminal ใช้คำสั่ง
 
 ```bash
+cd sec1_gr4_ws_src/server
 npm install nodemon express dotenv mysql2 cors multer cookie-parser jsonwebtoken
 ```
 และในไฟล์ package.json ควรมี dependencies เพิ่มเองโดยอัตโนมัติ ดังนี้
@@ -61,16 +63,22 @@ npm install nodemon express dotenv mysql2 cors multer cookie-parser jsonwebtoken
 }
 ```
 <br>
-หลังจากติดตั้ง module ที่จําเป็นทั้งหมดแล้ว ผู้ใช้จะต้องสร้างฐานข้อมูล SQL ใหม่ นําเข้าจากไฟล์ SQL ชื่อ “sec1_gr4_database.sql” และเปลี่ยนข้อมูลประจําตัวของ DB ใน .env ดังนี้
+หลังจากติดตั้ง module ที่จําเป็นทั้งหมดแล้ว ผู้ใช้จะต้องสร้างฐานข้อมูล SQL ใหม่ โดยเปิดโปรแกรม MySQL Workbench<br>
+และนําเข้าไฟล์ SQL ชื่อ “sec1_gr4_database.sql” เมื่อนำเข้าไฟล์เสร็จสิ้นแล้วให้ทำการ Run และตรวจสอบว่าไม่เกิด error<br>
+หลังจากนั้นคลิกที่แถบ server > users and privileges > Add Account และทำการตั้งชื่อและรหัสผ่านตามต้องการ<br>
+ที่แถบ Schema Privileges ให้ทำการ Add Entry โดยกดปุ่ม Add Entry > Selected Schema: khaimeaow_db > คลิก OK<br>
+ที่แถบ Object Right ให้ทำการเพิ่มสิทธิ์ได้แก่ SELECT,INSERT,UPDATE,DELETE แล้วกด Apply เป็นอันเสร็จสิ้น การตั้งค่าใน SQL<br><br>
 
+
+ที่ไฟล์ .env กำหนดให้ผู้ใช้ตั้ง DB_USER และ DB_PASSWD เหมือนที่ตั้งใน SQL WorkBench ไว้
 ```bash
 # PORT
 PORT = 8080
 
 # For Connection
 DB_HOST = localhost
-DB_USER = khaimeaow_teamDev
-DB_PASSWD = 1234
+DB_USER = ****
+DB_PASSWD = ****
 DB_NAME = khaimeaow_db
 SECRET = "secret"
 ```
@@ -79,14 +87,12 @@ SECRET = "secret"
 1. client terminal
    
 ```bash
-cd sec1_gr4_fe_src/client
 npm start
 ```
 
 2. server terminal
 
 ```bash
-cd sec1_gr4_ws_src/server
 npm start
 ```
 <br>
