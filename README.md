@@ -9,7 +9,7 @@ This is our Web Technology Project, the cat shop "KhaiMeaow"🐈╰(*°▽°*)�
 cd sec1_gr4_fe_src/client
 ```
 ```bash
-npm install 
+npm install nodemon express cors
 ```
 และในไฟล์ package.json ควรมี dependencies เพิ่มเองโดยอัตโนมัติ ดังนี้
 
